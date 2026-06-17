@@ -1,0 +1,67 @@
+name: sipilah_app
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.9
+  google_fonts: ^8.0.2
+  shared_preferences: ^2.5.5
+  lottie: ^3.3.2
+  image: ^4.8.0
+  image_picker: ^1.2.1
+  vs_scrollbar: ^1.0.0
+  collection: ^1.19.1
+  flutter_local_notifications: ^21.0.0
+  firebase_messaging: ^16.1.3
+  firebase_core: ^4.6.0
+  cloud_firestore: ^6.3.0
+  cached_network_image: ^3.4.1
+  provider: ^6.1.5+1
+  tflite_flutter: ^0.12.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  intl: ^0.20.2
+  permission_handler: ^12.0.1
+  sqflite: ^2.4.2+1
+  path: ^1.9.1
+  
+
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+  flutter_lints: ^6.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo_sipilah.png"
+  
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo_sipilah.png
+    - assets/onboarding/onboarding_1.png
+    - assets/onboarding/onboarding_2.png
+    - assets/onboarding/onboarding_3.png
+    - assets/home.png
+    - assets/artikel/jenis_jenis_sampah.png
+    - assets/artikel/sampah_plastik_rumah_tangga.jpg
+    - assets/artikel/memilah_sampah.jpg
+    - assets/artikel/menjual_sampah.jpg
+    - assets/artikel/bahaya_mikroplastik.jpg
+    - assets/artikel/sampah_organik_menjadi_kompos.jpg
+    - assets/model/mobilenet_v2_final_1.tflite
+    - assets/loading2.json
